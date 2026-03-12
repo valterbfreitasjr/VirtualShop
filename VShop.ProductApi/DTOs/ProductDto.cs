@@ -8,7 +8,7 @@ public class ProductDto
     public int Id { get; set; }
 
     [Required(ErrorMessage = "The Name is required.")]
-    [MinLength(3)]
+    [MinLength(2)]
     [MaxLength(100)]
     public string? Name { get; set; }
 
